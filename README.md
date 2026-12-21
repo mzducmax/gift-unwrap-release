@@ -1,5 +1,5 @@
-# Giant Gift Unwrap — Releases
+# Gift Unwrap — Releases
 
-Public download page for the Giant Gift Unwrap portable Windows build.
+Public download page for the Gift Unwrap portable Windows build.
 
-Grab the latest **GiantGiftUnwrap<version>.zip** from the [Releases](https://github.com/mzducmax/giant-gift-unwrap-release/releases) tab, unzip, and run the single `GiantGiftUnwrap.exe`.
+Grab the latest **GiftUnwrap<version>.zip** from the [Releases](https://github.com/mzducmax/gift-unwrap-release/releases) tab, unzip, and run the single `GiftUnwrap.exe`.
